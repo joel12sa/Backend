@@ -1,0 +1,16 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+
+# ORM
+sqlalchemy==2.0.31
+psycopg2-binary==2.9.9
+
+# Manejo de variables de entorno
+python-dotenv==1.0.1
+
+# Validaciones y esquemas
+pydantic==2.7.4
+
+passlib[bcrypt]
+pytest==8.2.1
+httpx==0.27.0

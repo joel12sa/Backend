@@ -1,0 +1,44 @@
+# Entornos virtuales
+venv/
+.env
+*.env
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.log
+
+# Archivos de test/coverage
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Archivos de base de datos
+*.db
+*.sqlite3
+
+# Archivos de IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+docker-compose.override.yml
+*.pid
+*.sock
+
+# Archivos de dependencias y cache
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
